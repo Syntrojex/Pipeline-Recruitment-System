@@ -2,7 +2,7 @@
 
 <img src="./favicon.svg" width="72" height="72" alt="Pipeline logo"/>
 
-# Pipeline
+# Pipeline Recruitment Manager
 
 ### A hiring board built on a linked list
 
